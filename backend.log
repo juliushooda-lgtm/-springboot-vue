@@ -1,0 +1,623 @@
+[INFO] Scanning for projects...
+Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml
+Progress (1): 234 BProgress (2): 234 B | 398 BProgress (3): 234 B | 398 B | 249 BProgress (4): 234 B | 398 B | 249 B | 255 B                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml (249 B at 254 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml (255 B at 260 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml (398 B at 406 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml (234 B at 239 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml
+Progress (1): 4.6 kBProgress (1): 9.7 kBProgress (1): 14 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml (14 kB at 66 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml
+Progress (1): 375 BProgress (2): 375 B | 394 BProgress (3): 375 B | 394 B | 242 B                                   Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml (375 B at 1.7 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml (394 B at 1.8 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml (242 B at 1.1 kB/s)
+Progress (1): 3.1 kBProgress (1): 7.7 kBProgress (1): 12 kB Progress (1): 17 kBProgress (1): 20 kBProgress (1): 21 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml (21 kB at 45 kB/s)
+[INFO] 
+[INFO] -------------------< com.market:second-hand-market >--------------------
+[INFO] Building second-hand-market 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.1.5:run (default-cli) > test-compile @ second-hand-market >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ second-hand-market ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ second-hand-market ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ second-hand-market ---
+[INFO] skip non existing resourceDirectory D:\znt\second-hand-market-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ second-hand-market ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.1.5:run (default-cli) < test-compile @ second-hand-market <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.1.5:run (default-cli) @ second-hand-market ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.5)
+
+2026-04-29T08:47:02.795+08:00  INFO 26176 --- [           main] com.market.SecondHandMarketApplication   : Starting SecondHandMarketApplication using Java 21.0.10 with PID 26176 (D:\znt\second-hand-market-backend\target\classes started by 35664 in D:\znt\second-hand-market-backend)
+2026-04-29T08:47:02.795+08:00 DEBUG 26176 --- [           main] com.market.SecondHandMarketApplication   : Running with Spring Boot v3.1.5, Spring v6.0.13
+2026-04-29T08:47:02.795+08:00  INFO 26176 --- [           main] com.market.SecondHandMarketApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-29T08:47:03.353+08:00  INFO 26176 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-29T08:47:03.353+08:00  INFO 26176 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-29T08:47:03.387+08:00  INFO 26176 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-29T08:47:04.098+08:00  INFO 26176 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-04-29T08:47:04.118+08:00  INFO 26176 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-29T08:47:04.118+08:00  INFO 26176 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2026-04-29T08:47:04.222+08:00  INFO 26176 --- [           main] o.a.c.c.C.[.[localhost].[/api/v1]        : Initializing Spring embedded WebApplicationContext
+2026-04-29T08:47:04.222+08:00  INFO 26176 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1385 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Get /192.168.227.77 network interface 
+Get network interface info: name:wireless_32768 (MediaTek Wi-Fi 6 MT7921 Wireless LAN Card)
+Initialization Sequence datacenterId:20 workerId:14
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.7 
+2026-04-29T08:47:05.006+08:00  INFO 26176 --- [           main] org.redisson.Version                     : Redisson 3.23.5
+2026-04-29T08:47:05.208+08:00  INFO 26176 --- [isson-netty-4-5] o.r.c.pool.MasterPubSubConnectionPool    : 1 connections initialized for localhost/127.0.0.1:6379
+2026-04-29T08:47:05.235+08:00  INFO 26176 --- [sson-netty-4-24] o.r.c.pool.MasterConnectionPool          : 10 connections initialized for localhost/127.0.0.1:6379
+2026-04-29T08:47:05.284+08:00  INFO 26176 --- [           main] c.m.module.order.task.OrderCancelTask    : ËÆ¢ÂçïËá™Âä®ÂèñÊ∂à‰ªªÂä°Â∑≤ÂêØÂä®
+2026-04-29T08:47:05.646+08:00  INFO 26176 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path '/api/v1'
+2026-04-29T08:47:05.651+08:00  INFO 26176 --- [           main] com.market.SecondHandMarketApplication   : Started SecondHandMarketApplication in 3.211 seconds (process running for 3.577)
+========================================
+∂˛ ÷ –≥°œµÕ≥∆Ù∂Ø≥…π¶£°
+Ω”ø⁄Œƒµµ: http://localhost:8080/api/v1
+========================================
+2026-04-29T08:47:05.701+08:00  INFO 26176 --- [nio-8080-exec-1] o.a.c.c.C.[.[localhost].[/api/v1]        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-29T08:47:05.701+08:00  INFO 26176 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-29T08:47:05.701+08:00  INFO 26176 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@640348f0] was not registered for synchronization because synchronization is not active
+2026-04-29T08:47:05.743+08:00  INFO 26176 --- [nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-29T08:47:05.917+08:00  INFO 26176 --- [nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb
+2026-04-29T08:47:05.917+08:00  INFO 26176 --- [nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+JDBC Connection [HikariProxyConnection@1593948809 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id, name, parent_id as parentId, level, sort_order as sortOrder, icon FROM category WHERE deleted = 0 AND status = 1 ORDER BY parent_id, sort_order
+==> Parameters: 
+<==    Columns: id, name, parentId, level, sortOrder, icon
+<==        Row: 1,  ˝¬ÎµÁ◊”, 0, 1, 1, Iphone
+<==        Row: 2, µÁƒ‘∞Ïπ´, 0, 1, 2, Monitor
+<==        Row: 3, ∑˛◊∞–¨∞¸, 0, 1, 3, Goods
+<==        Row: 4, º“æ”…˙ªÓ, 0, 1, 4, House
+<==        Row: 5, Õº È“ÙœÒ, 0, 1, 5, Reading
+<==        Row: 6, ‘À∂ØªßÕ‚, 0, 1, 6, Basketball
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@640348f0]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4501d4f6] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1083526867 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id,username,password,nickname,avatar,email,phone,gender,credit_score,status,role,last_login_time,created_at,updated_at,deleted FROM user WHERE id=? AND deleted=0
+==> Parameters: 1(Long)
+<==    Columns: id, username, password, nickname, avatar, email, phone, gender, credit_score, status, role, last_login_time, created_at, updated_at, deleted
+<==        Row: 1, zhangsan, $2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iAt6Z5EH, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, zhangsan@example.com, 13800138001, 1, 98, 1, 0, null, 2026-04-17 16:36:10, 2026-04-17 16:36:10, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4501d4f6]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@12c89e10] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@470770233 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id, name, parent_id as parentId, level, sort_order as sortOrder, icon FROM category WHERE deleted = 0 AND status = 1 ORDER BY parent_id, sort_order
+==> Parameters: 
+<==    Columns: id, name, parentId, level, sortOrder, icon
+<==        Row: 1,  ˝¬ÎµÁ◊”, 0, 1, 1, Iphone
+<==        Row: 2, µÁƒ‘∞Ïπ´, 0, 1, 2, Monitor
+<==        Row: 3, ∑˛◊∞–¨∞¸, 0, 1, 3, Goods
+<==        Row: 4, º“æ”…˙ªÓ, 0, 1, 4, House
+<==        Row: 5, Õº È“ÙœÒ, 0, 1, 5, Reading
+<==        Row: 6, ‘À∂ØªßÕ‚, 0, 1, 6, Basketball
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@12c89e10]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@14133d29] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@228205933 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1
+==> Parameters: 
+<==    Columns: total
+<==        Row: 69
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 69, Black Diamond µ«…Ω’» “ª∂‘, 380.00, 799.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 92, 13, 9, 1, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 68, The North Face µ«…Ω∞¸ 65L, 680.00, 1499.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 147, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 67, Specialized …¡µÁ …Ωµÿ≥µ Rockhopper, 4200.00, 7999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80
+<==        Row: 66, Giant Ω›∞≤Ãÿ π´¬∑≥µ TCR Advanced, 3500.00, 6999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==        Row: 65, Keep ªÆ¥¨ª˙ R1 Pro, 1800.00, 3299.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 190, 31, 22, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 64, —∆¡ÂÃ◊◊∞ 5-30KG ø…µ˜Ω⁄, 680.00, 1299.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 62, °∂»˝ÃÂ°∑»´Ã◊»˝≤· ¡ı¥»–¿, 85.00, 168.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 134, 22, 16, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 61, °∂Spring Boot µ’Ω°∑ µ⁄4∞Ê, 65.00, 99.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 59, °∂…Ëº∆ƒ£ Ω°∑ GoF ÷–Œƒ∞Ê, 55.00, 89.00, 1, 3, ±±æ© –Œ˜≥««¯, 1, 78, 12, 8, 2, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80
+<==        Row: 58, °∂¥˙¬Î’˚Ω‡÷Æµ¿°∑ ÷–Œƒ∞Ê, 45.00, 79.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 67, 10, 7, 1, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 57, »ÀÃÂπ§—ß“Œ Herman Miller Aeron, 5500.00, 12000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 56, “Àº“ ALEX ≥ÈÃÎπÒ ∞◊…´, 280.00, 599.00, 1, 3, …œ∫£ –æ≤∞≤«¯, 1, 89, 12, 8, 1, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 55, Dyson ¥˜…≠ ¥µ∑Áª˙ HD15, 1800.00, 3200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 54, À…œ¬ πˆÕ≤œ¥“¬ª˙ 10KG, 2200.00, 4999.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 22, 15, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80
+<==        Row: 53, √¿µƒ ±‰∆µø’µ˜ 1.5∆• π“ª˙, 1200.00, 2999.00, 1, 3, …Ó€⁄ –ƒœ…Ω«¯, 1, 189, 28, 19, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 52, Samsonite –¬–„¿ˆ 28¥Á––¿Óœ‰ ∫⁄…´, 680.00, 1299.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 51, Coach ﬁ¢≥€ Õ–Ãÿ∞¸ ◊ÿ…´, 1800.00, 3500.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 50, Salomon »¯¬Â√… ‘Ω“∞≈‹–¨ 43¬Î, 580.00, 1099.00, 1, 3, ±±æ© –≥Ø—Ù«¯, 1, 134, 19, 13, 2, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80
+<==      Total: 20
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@14133d29]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@48cddd90] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1110816480 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1
+==> Parameters: 
+<==    Columns: total
+<==        Row: 69
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 ORDER BY p.created_at DESC LIMIT ?,?
+==> Parameters: 20(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 49, On ∞∫≈‹ Cloudmonster ∞◊…´ 41¬Î, 780.00, 1299.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 167, 26, 18, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80
+<==        Row: 48, New Balance 990v5 ª“…´ 42¬Î, 950.00, 1299.00, 1, 1, …Ó€⁄ –∏£ÃÔ«¯, 1, 198, 32, 23, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80
+<==        Row: 47, Burberry ∑Á“¬ M¬Î æ≠µ‰∏ÒŒ∆, 6800.00, 14000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 267, 44, 33, 7, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80
+<==        Row: 46, Max Mara Õ’…´¥Û“¬ S¬Î, 5500.00, 12000.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80
+<==        Row: 45, Arc'teryx  º◊ÊƒÒ »Ìø«Õ‚Ã◊ L¬Î, 2800.00, 5200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 44, Moncler √…ø⁄ ”»ﬁ±≥–ƒ M¬Î, 3800.00, 7500.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80
+<==        Row: 43, Canada Goose º”ƒ√¥Û∂Ï ”»ﬁ∑˛ L¬Î, 4500.00, 9800.00, 1, 2, …Ó€⁄ –ƒœ…Ω«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 42, »˝–« 32”¢¥Á «˙√Êœ‘ æ∆˜ C32G75T, 2200.00, 3999.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 189, 31, 22, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80
+<==        Row: 41, LG 27”¢¥Á 4K IPSœ‘ æ∆˜ 27UK850, 1800.00, 3299.00, 1, 3, …œ∫£ –∆÷∂´–¬«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80
+<==        Row: 40, Dell XPS 15 9530 2023øÓ, 9800.00, 14999.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 267, 44, 32, 6, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80
+<==        Row: 39, –°√◊± º«±æ Pro 14 2023, 4800.00, 6999.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 198, 31, 22, 4, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80
+<==        Row: 38, ª™À∂ ROG ª√16 2023 ”Œœ∑±æ, 11000.00, 16999.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 345, 58, 43, 9, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1541807084-5c52e6e76cf3?w=800&q=80
+<==        Row: 37, ¡™œÎ ThinkPad X1 Carbon 2023, 8500.00, 13999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 289, 45, 33, 7, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80
+<==        Row: 36, Steam Deck 512G OLED∞Ê, 4200.00, 5199.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 389, 67, 51, 12, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&q=80
+<==        Row: 35, Xbox Series X π˙––, 3500.00, 3999.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=800&q=80
+<==        Row: 34, Nintendo Switch OLED ∞◊…´, 2200.00, 2599.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 456, 78, 61, 15, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800&q=80
+<==        Row: 33, PS5 π‚«˝∞Ê π˙––, 3200.00, 3999.00, 1, 2, …Ó€⁄ –ƒœ…Ω«¯, 1, 678, 112, 89, 22, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&q=80
+<==        Row: 32, ª™Œ™ Watch GT4 46mm ∫⁄…´, 1200.00, 1799.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 167, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80
+<==        Row: 31, Apple Watch Series 9 45mm, 2800.00, 3999.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 39, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80
+<==        Row: 30, DJI Osmo Pocket 3 ø⁄¥¸œ‡ª˙, 2400.00, 2799.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 198, 34, 25, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80
+<==      Total: 20
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@48cddd90]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d95573e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1198341198 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 1(Long)
+<==    Columns: total
+<==        Row: 26
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 1(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 36, Steam Deck 512G OLED∞Ê, 4200.00, 5199.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 389, 67, 51, 12, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&q=80
+<==        Row: 35, Xbox Series X π˙––, 3500.00, 3999.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=800&q=80
+<==        Row: 34, Nintendo Switch OLED ∞◊…´, 2200.00, 2599.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 456, 78, 61, 15, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800&q=80
+<==        Row: 33, PS5 π‚«˝∞Ê π˙––, 3200.00, 3999.00, 1, 2, …Ó€⁄ –ƒœ…Ω«¯, 1, 678, 112, 89, 22, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&q=80
+<==        Row: 32, ª™Œ™ Watch GT4 46mm ∫⁄…´, 1200.00, 1799.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 167, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80
+<==        Row: 31, Apple Watch Series 9 45mm, 2800.00, 3999.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 39, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80
+<==        Row: 30, DJI Osmo Pocket 3 ø⁄¥¸œ‡ª˙, 2400.00, 2799.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 198, 34, 25, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80
+<==        Row: 29, ∏ª ø X-T5 ª˙…Ì ∫⁄…´, 9800.00, 13999.00, 1, 2, ±±æ© –≤˝∆Ω«¯, 1, 267, 45, 33, 7, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=800&q=80
+<==        Row: 28, º—ƒ‹ EOS R6 Mark II ª˙…Ì, 14500.00, 21999.00, 1, 2, …Ó€⁄ –±¶∞≤«¯, 1, 389, 64, 47, 11, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1502920917128-1aa500764b5b?w=800&q=80
+<==        Row: 27, À˜ƒ· A7M4 ª˙…Ì, 12800.00, 19999.00, 1, 2, π„÷› –∑¨ÿÆ«¯, 1, 456, 78, 56, 14, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80
+<==        Row: 26, JBL Charge 5 ¿∂—¿“Ùœ‰, 580.00, 1099.00, 1, 3, …œ∫£ ––Ïª„«¯, 1, 134, 18, 12, 2, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80
+<==        Row: 25, Bose QuietComfort 45 Ωµ‘Î∂˙ª˙, 1800.00, 2499.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 189, 31, 24, 5, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80
+<==        Row: 24, AirPods Pro µ⁄∂˛¥˙, 1200.00, 1899.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 312, 52, 38, 9, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80
+<==        Row: 23, –°√◊∆Ω∞Â6 Pro 12+256G, 2200.00, 3299.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 145, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800&q=80
+<==        Row: 22, ª™Œ™ MatePad Pro 13.2 12+256G, 3800.00, 5999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 178, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1589739900243-4b52cd9b104e?w=800&q=80
+<==        Row: 21, »˝–« Galaxy Tab S9 Ultra 12G+256G, 5200.00, 8999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 27, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80
+<==        Row: 20, vivo X100 Pro 16+256G ¿∂…´, 3800.00, 4999.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 156, 22, 15, 3, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?w=800&q=80
+<==        Row: 19, ª™Œ™ Mate 60 Pro 12+512G, 5500.00, 6999.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 567, 89, 72, 18, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=800&q=80
+<==        Row: 18, OPPO Find X7 Ultra 16+512G, 4200.00, 6999.00, 1, 2, …Ó€⁄ –ƒœ…Ω«¯, 1, 198, 28, 19, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&q=80
+<==        Row: 17, »˝–« Galaxy S24 Ultra 512G, 5800.00, 9999.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 289, 43, 31, 7, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80
+<==      Total: 20
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d95573e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@27c57d98] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@758978280 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 2(Long)
+<==    Columns: total
+<==        Row: 7
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 2(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 42, »˝–« 32”¢¥Á «˙√Êœ‘ æ∆˜ C32G75T, 2200.00, 3999.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 189, 31, 22, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80
+<==        Row: 41, LG 27”¢¥Á 4K IPSœ‘ æ∆˜ 27UK850, 1800.00, 3299.00, 1, 3, …œ∫£ –∆÷∂´–¬«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80
+<==        Row: 40, Dell XPS 15 9530 2023øÓ, 9800.00, 14999.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 267, 44, 32, 6, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80
+<==        Row: 39, –°√◊± º«±æ Pro 14 2023, 4800.00, 6999.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 198, 31, 22, 4, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80
+<==        Row: 38, ª™À∂ ROG ª√16 2023 ”Œœ∑±æ, 11000.00, 16999.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 345, 58, 43, 9, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1541807084-5c52e6e76cf3?w=800&q=80
+<==        Row: 37, ¡™œÎ ThinkPad X1 Carbon 2023, 8500.00, 13999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 289, 45, 33, 7, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80
+<==        Row: 2, MacBook Pro M2 2023øÓ 16¥Á, 12800.00, 19999.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 513, 89, 67, 15, 2026-04-17 16:36:10, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80
+<==      Total: 7
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@27c57d98]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d7a16a3] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1736605139 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 3(Long)
+<==    Columns: total
+<==        Row: 13
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 3(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 52, Samsonite –¬–„¿ˆ 28¥Á––¿Óœ‰ ∫⁄…´, 680.00, 1299.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 51, Coach ﬁ¢≥€ Õ–Ãÿ∞¸ ◊ÿ…´, 1800.00, 3500.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 50, Salomon »¯¬Â√… ‘Ω“∞≈‹–¨ 43¬Î, 580.00, 1099.00, 1, 3, ±±æ© –≥Ø—Ù«¯, 1, 134, 19, 13, 2, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80
+<==        Row: 49, On ∞∫≈‹ Cloudmonster ∞◊…´ 41¬Î, 780.00, 1299.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 167, 26, 18, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80
+<==        Row: 48, New Balance 990v5 ª“…´ 42¬Î, 950.00, 1299.00, 1, 1, …Ó€⁄ –∏£ÃÔ«¯, 1, 198, 32, 23, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80
+<==        Row: 47, Burberry ∑Á“¬ M¬Î æ≠µ‰∏ÒŒ∆, 6800.00, 14000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 267, 44, 33, 7, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80
+<==        Row: 46, Max Mara Õ’…´¥Û“¬ S¬Î, 5500.00, 12000.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80
+<==        Row: 45, Arc'teryx  º◊ÊƒÒ »Ìø«Õ‚Ã◊ L¬Î, 2800.00, 5200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 44, Moncler √…ø⁄ ”»ﬁ±≥–ƒ M¬Î, 3800.00, 7500.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80
+<==        Row: 43, Canada Goose º”ƒ√¥Û∂Ï ”»ﬁ∑˛ L¬Î, 4500.00, 9800.00, 1, 2, …Ó€⁄ –ƒœ…Ω«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 11, ±±√Ê The North Face ≥Â∑Ê“¬ M¬Î, 680.00, 1599.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 168, 31, 25, 4, 2026-04-17 16:36:10, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80
+<==        Row: 10, Adidas Ultraboost 22 ≈‹–¨ 41¬Î, 380.00, 1099.00, 1, 3, ±±æ© –≥Ø—Ù«¯, 1, 98, 19, 14, 2, 2026-04-17 16:36:10, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80
+<==        Row: 9, Nike Air Force 1 ∞◊…´ 42¬Î, 450.00, 799.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 134, 28, 22, 5, 2026-04-17 16:36:10, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80
+<==      Total: 13
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d7a16a3]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7e4724d3] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1958694819 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 5(Long)
+<==    Columns: total
+<==        Row: 9
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 5(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 62, °∂»˝ÃÂ°∑»´Ã◊»˝≤· ¡ı¥»–¿, 85.00, 168.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 134, 22, 16, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 61, °∂Spring Boot µ’Ω°∑ µ⁄4∞Ê, 65.00, 99.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 59, °∂…Ëº∆ƒ£ Ω°∑ GoF ÷–Œƒ∞Ê, 55.00, 89.00, 1, 3, ±±æ© –Œ˜≥««¯, 1, 78, 12, 8, 2, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80
+<==        Row: 58, °∂¥˙¬Î’˚Ω‡÷Æµ¿°∑ ÷–Œƒ∞Ê, 45.00, 79.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 67, 10, 7, 1, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 8, À„∑®µº¬€ µ⁄3∞Ê ”¢Œƒ∞Ê, 120.00, 268.00, 1, 3, ±±æ© –Œ˜≥««¯, 1, 90, 15, 11, 3, 2026-04-17 16:36:10, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80
+<==        Row: 7, JavaScript∏ﬂº∂≥Ã–Ú…Ëº∆ µ⁄4∞Ê, 89.00, 129.00, 1, 1, π„÷› –‘Ω–„«¯, 1, 45, 8, 6, 1, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 6, …Ó»Î¿ÌΩ‚º∆À„ª˙œµÕ≥ µ⁄3∞Ê, 55.00, 139.00, 1, 3, …œ∫£ ––Ïª„«¯, 1, 67, 12, 9, 2, 2026-04-17 16:36:10, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==      Total: 9
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7e4724d3]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3c736cbd] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@915081165 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 4(Long)
+<==    Columns: total
+<==        Row: 7
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 4(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 57, »ÀÃÂπ§—ß“Œ Herman Miller Aeron, 5500.00, 12000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 56, “Àº“ ALEX ≥ÈÃÎπÒ ∞◊…´, 280.00, 599.00, 1, 3, …œ∫£ –æ≤∞≤«¯, 1, 89, 12, 8, 1, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 55, Dyson ¥˜…≠ ¥µ∑Áª˙ HD15, 1800.00, 3200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 54, À…œ¬ πˆÕ≤œ¥“¬ª˙ 10KG, 2200.00, 4999.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 22, 15, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80
+<==        Row: 53, √¿µƒ ±‰∆µø’µ˜ 1.5∆• π“ª˙, 1200.00, 2999.00, 1, 3, …Ó€⁄ –ƒœ…Ω«¯, 1, 189, 28, 19, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 13, ∑…¿˚∆÷ø’∆¯æªªØ∆˜ AC2887, 580.00, 1299.00, 1, 3, ±±æ© –∑·Ã®«¯, 1, 112, 18, 13, 2, 2026-04-17 16:36:10, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80
+<==        Row: 12, ¥˜…≠ V12 ŒﬁœﬂŒ¸≥æ∆˜, 2200.00, 4490.00, 1, 2, π„÷› –∑¨ÿÆ«¯, 1, 203, 42, 35, 7, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80
+<==      Total: 7
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3c736cbd]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4bcc5d3e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1062959437 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ?
+==> Parameters: 6(Long)
+<==    Columns: total
+<==        Row: 7
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 6(Long), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 69, Black Diamond µ«…Ω’» “ª∂‘, 380.00, 799.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 92, 13, 9, 1, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 68, The North Face µ«…Ω∞¸ 65L, 680.00, 1499.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 147, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 67, Specialized …¡µÁ …Ωµÿ≥µ Rockhopper, 4200.00, 7999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80
+<==        Row: 66, Giant Ω›∞≤Ãÿ π´¬∑≥µ TCR Advanced, 3500.00, 6999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==        Row: 65, Keep ªÆ¥¨ª˙ R1 Pro, 1800.00, 3299.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 190, 31, 22, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 64, —∆¡ÂÃ◊◊∞ 5-30KG ø…µ˜Ω⁄, 680.00, 1299.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 14, µœø®ŸØ…Ωµÿ◊‘––≥µ 26¥Á, 650.00, 1299.00, 1, 3, …Ó€⁄ –±¶∞≤«¯, 1, 178, 36, 29, 6, 2026-04-17 16:36:10, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==      Total: 7
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4bcc5d3e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7a37eb63] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1140144871 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 6(Long), 2(Integer)
+<==    Columns: total
+<==        Row: 6
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 6(Long), 2(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 69, Black Diamond µ«…Ω’» “ª∂‘, 380.00, 799.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 92, 13, 9, 1, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 68, The North Face µ«…Ω∞¸ 65L, 680.00, 1499.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 147, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 67, Specialized …¡µÁ …Ωµÿ≥µ Rockhopper, 4200.00, 7999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80
+<==        Row: 66, Giant Ω›∞≤Ãÿ π´¬∑≥µ TCR Advanced, 3500.00, 6999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==        Row: 65, Keep ªÆ¥¨ª˙ R1 Pro, 1800.00, 3299.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 190, 31, 22, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 64, —∆¡ÂÃ◊◊∞ 5-30KG ø…µ˜Ω⁄, 680.00, 1299.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7a37eb63]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d326802] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@190600618 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 6(Long), 4(Integer)
+<==    Columns: total
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d326802]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6fc44733] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@732644312 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 6(Long), 3(Integer)
+<==    Columns: total
+<==        Row: 1
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 6(Long), 3(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 14, µœø®ŸØ…Ωµÿ◊‘––≥µ 26¥Á, 650.00, 1299.00, 1, 3, …Ó€⁄ –±¶∞≤«¯, 1, 178, 36, 29, 6, 2026-04-17 16:36:10, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6fc44733]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@44ec0083] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@558697245 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 6(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@44ec0083]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62404588] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@648567930 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 5(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 3
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 5(Long), 1(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 7, JavaScript∏ﬂº∂≥Ã–Ú…Ëº∆ µ⁄4∞Ê, 89.00, 129.00, 1, 1, π„÷› –‘Ω–„«¯, 1, 45, 8, 6, 1, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62404588]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@599d259d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@475197968 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 3(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 1
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 3(Long), 1(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 48, New Balance 990v5 ª“…´ 42¬Î, 950.00, 1299.00, 1, 1, …Ó€⁄ –∏£ÃÔ«¯, 1, 198, 32, 23, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@599d259d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1368aa3d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1743790438 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 4(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1368aa3d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46ac3d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@243939777 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 2(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46ac3d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@13a66037] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@127095008 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ?
+==> Parameters: 1(Long), 1(Integer)
+<==    Columns: total
+<==        Row: 3
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.category_id = ? AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 1(Long), 1(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 30, DJI Osmo Pocket 3 ø⁄¥¸œ‡ª˙, 2400.00, 2799.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 198, 34, 25, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80
+<==        Row: 25, Bose QuietComfort 45 Ωµ‘Î∂˙ª˙, 1800.00, 2499.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 189, 31, 24, 5, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80
+<==        Row: 3, À˜ƒ· WH-1000XM5 Ωµ‘Î∂˙ª˙, 1899.00, 2499.00, 1, 1, π„÷› –ÃÏ∫”«¯, 1, 156, 23, 18, 3, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@13a66037]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3a24d270] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1590777192 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1 AND p.condition_type = ?
+==> Parameters: 1(Integer)
+<==    Columns: total
+<==        Row: 7
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 AND p.condition_type = ? ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 1(Integer), 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 48, New Balance 990v5 ª“…´ 42¬Î, 950.00, 1299.00, 1, 1, …Ó€⁄ –∏£ÃÔ«¯, 1, 198, 32, 23, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80
+<==        Row: 30, DJI Osmo Pocket 3 ø⁄¥¸œ‡ª˙, 2400.00, 2799.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 198, 34, 25, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80
+<==        Row: 25, Bose QuietComfort 45 Ωµ‘Î∂˙ª˙, 1800.00, 2499.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 189, 31, 24, 5, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80
+<==        Row: 7, JavaScript∏ﬂº∂≥Ã–Ú…Ëº∆ µ⁄4∞Ê, 89.00, 129.00, 1, 1, π„÷› –‘Ω–„«¯, 1, 45, 8, 6, 1, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 3, À˜ƒ· WH-1000XM5 Ωµ‘Î∂˙ª˙, 1899.00, 2499.00, 1, 1, π„÷› –ÃÏ∫”«¯, 1, 156, 23, 18, 3, 2026-04-17 16:36:10, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80
+<==      Total: 7
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3a24d270]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@54856441] was not registered for synchronization because synchronization is not active
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@164fe320] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@400632291 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id, name, parent_id as parentId, level, sort_order as sortOrder, icon FROM category WHERE deleted = 0 AND status = 1 ORDER BY parent_id, sort_order
+==> Parameters: 
+<==    Columns: id, name, parentId, level, sortOrder, icon
+<==        Row: 1,  ˝¬ÎµÁ◊”, 0, 1, 1, Iphone
+<==        Row: 2, µÁƒ‘∞Ïπ´, 0, 1, 2, Monitor
+<==        Row: 3, ∑˛◊∞–¨∞¸, 0, 1, 3, Goods
+<==        Row: 4, º“æ”…˙ªÓ, 0, 1, 4, House
+<==        Row: 5, Õº È“ÙœÒ, 0, 1, 5, Reading
+<==        Row: 6, ‘À∂ØªßÕ‚, 0, 1, 6, Basketball
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@54856441]
+JDBC Connection [HikariProxyConnection@765162558 wrapping com.mysql.cj.jdbc.ConnectionImpl@dda41b8] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1
+==> Parameters: 
+<==    Columns: total
+<==        Row: 69
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 69, Black Diamond µ«…Ω’» “ª∂‘, 380.00, 799.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 92, 13, 9, 1, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 68, The North Face µ«…Ω∞¸ 65L, 680.00, 1499.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 147, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 67, Specialized …¡µÁ …Ωµÿ≥µ Rockhopper, 4200.00, 7999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80
+<==        Row: 66, Giant Ω›∞≤Ãÿ π´¬∑≥µ TCR Advanced, 3500.00, 6999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==        Row: 65, Keep ªÆ¥¨ª˙ R1 Pro, 1800.00, 3299.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 190, 31, 22, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 64, —∆¡ÂÃ◊◊∞ 5-30KG ø…µ˜Ω⁄, 680.00, 1299.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 62, °∂»˝ÃÂ°∑»´Ã◊»˝≤· ¡ı¥»–¿, 85.00, 168.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 134, 22, 16, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 61, °∂Spring Boot µ’Ω°∑ µ⁄4∞Ê, 65.00, 99.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 59, °∂…Ëº∆ƒ£ Ω°∑ GoF ÷–Œƒ∞Ê, 55.00, 89.00, 1, 3, ±±æ© –Œ˜≥««¯, 1, 78, 12, 8, 2, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80
+<==        Row: 58, °∂¥˙¬Î’˚Ω‡÷Æµ¿°∑ ÷–Œƒ∞Ê, 45.00, 79.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 67, 10, 7, 1, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 57, »ÀÃÂπ§—ß“Œ Herman Miller Aeron, 5500.00, 12000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 56, “Àº“ ALEX ≥ÈÃÎπÒ ∞◊…´, 280.00, 599.00, 1, 3, …œ∫£ –æ≤∞≤«¯, 1, 89, 12, 8, 1, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 55, Dyson ¥˜…≠ ¥µ∑Áª˙ HD15, 1800.00, 3200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 54, À…œ¬ πˆÕ≤œ¥“¬ª˙ 10KG, 2200.00, 4999.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 22, 15, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80
+<==        Row: 53, √¿µƒ ±‰∆µø’µ˜ 1.5∆• π“ª˙, 1200.00, 2999.00, 1, 3, …Ó€⁄ –ƒœ…Ω«¯, 1, 189, 28, 19, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 52, Samsonite –¬–„¿ˆ 28¥Á––¿Óœ‰ ∫⁄…´, 680.00, 1299.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 51, Coach ﬁ¢≥€ Õ–Ãÿ∞¸ ◊ÿ…´, 1800.00, 3500.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 50, Salomon »¯¬Â√… ‘Ω“∞≈‹–¨ 43¬Î, 580.00, 1099.00, 1, 3, ±±æ© –≥Ø—Ù«¯, 1, 134, 19, 13, 2, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80
+<==      Total: 20
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@164fe320]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@160d19c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1881466859 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT m.*, u.nickname as peer_nickname, u.avatar as peer_avatar FROM message m JOIN user u ON u.id = CASE WHEN m.from_user_id = ? THEN m.to_user_id ELSE m.from_user_id END WHERE (m.from_user_id = ? OR m.to_user_id = ?) AND m.deleted = 0 AND m.id = ( SELECT MAX(m2.id) FROM message m2 WHERE m2.deleted = 0 AND ((m2.from_user_id = ? AND m2.to_user_id = CASE WHEN m.from_user_id = ? THEN m.to_user_id ELSE m.from_user_id END) OR (m2.to_user_id = ? AND m2.from_user_id = CASE WHEN m.from_user_id = ? THEN m.to_user_id ELSE m.from_user_id END)) ) ORDER BY m.created_at DESC LIMIT 50
+==> Parameters: 1(Long), 1(Long), 1(Long), 1(Long), 1(Long), 1(Long), 1(Long)
+<==    Columns: id, from_user_id, to_user_id, content, type, is_read, read_time, created_at, deleted, peer_nickname, peer_avatar
+<==        Row: 1, 1, 4, <<BLOB>>, 1, 0, null, 2026-04-18 09:27:01, 0, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@160d19c]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@27fd151d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@760533596 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id,username,password,nickname,avatar,email,phone,gender,credit_score,status,role,last_login_time,created_at,updated_at,deleted FROM user WHERE id=? AND deleted=0
+==> Parameters: 4(Long)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d7c8e5] was not registered for synchronization because synchronization is not active
+<==    Columns: id, username, password, nickname, avatar, email, phone, gender, credit_score, status, role, last_login_time, created_at, updated_at, deleted
+<==        Row: 4, zhaoliu, $2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iAt6Z5EH, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, zhaoliu@example.com, 13800138004, 2, 92, 1, 0, null, 2026-04-17 16:36:10, 2026-04-17 16:36:10, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@27fd151d]
+JDBC Connection [HikariProxyConnection@341772120 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: UPDATE message SET is_read=1 WHERE from_user_id=? AND to_user_id=? AND is_read=0
+==> Parameters: 4(Long), 1(Long)
+<==    Updates: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d7c8e5]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6b1adb66] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1272200583 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT m.*, u.nickname as from_nickname, u.avatar as from_avatar FROM message m JOIN user u ON u.id = m.from_user_id WHERE ((m.from_user_id = ? AND m.to_user_id = ?) OR (m.from_user_id = ? AND m.to_user_id = ?)) AND m.deleted = 0 ORDER BY m.created_at ASC LIMIT 100
+==> Parameters: 1(Long), 4(Long), 4(Long), 1(Long)
+<==    Columns: id, from_user_id, to_user_id, content, type, is_read, read_time, created_at, deleted, from_nickname, from_avatar
+<==        Row: 1, 1, 4, <<BLOB>>, 1, 0, null, 2026-04-18 09:27:01, 0, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6b1adb66]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@c1f7ef0] was not registered for synchronization because synchronization is not active
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4c06d50d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@123133713 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id, name, parent_id as parentId, level, sort_order as sortOrder, icon FROM category WHERE deleted = 0 AND status = 1 ORDER BY parent_id, sort_order
+==> Parameters: 
+<==    Columns: id, name, parentId, level, sortOrder, icon
+<==        Row: 1,  ˝¬ÎµÁ◊”, 0, 1, 1, Iphone
+<==        Row: 2, µÁƒ‘∞Ïπ´, 0, 1, 2, Monitor
+<==        Row: 3, ∑˛◊∞–¨∞¸, 0, 1, 3, Goods
+<==        Row: 4, º“æ”…˙ªÓ, 0, 1, 4, House
+<==        Row: 5, Õº È“ÙœÒ, 0, 1, 5, Reading
+<==        Row: 6, ‘À∂ØªßÕ‚, 0, 1, 6, Basketball
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@c1f7ef0]
+JDBC Connection [HikariProxyConnection@443135986 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM product p WHERE p.deleted = 0 AND p.status = 1
+==> Parameters: 
+<==    Columns: total
+<==        Row: 69
+<==      Total: 1
+==>  Preparing: SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type, p.location, p.status, p.view_count, p.like_count, p.favorite_count, p.comment_count, p.created_at, u.id as seller_id, u.nickname as seller_nickname, u.avatar as seller_avatar, u.credit_score as seller_credit_score, (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls FROM product p LEFT JOIN user u ON p.user_id = u.id WHERE p.deleted = 0 AND p.status = 1 ORDER BY p.created_at DESC LIMIT ?
+==> Parameters: 20(Long)
+<==    Columns: id, title, price, original_price, stock, condition_type, location, status, view_count, like_count, favorite_count, comment_count, created_at, seller_id, seller_nickname, seller_avatar, seller_credit_score, image_urls
+<==        Row: 69, Black Diamond µ«…Ω’» “ª∂‘, 380.00, 799.00, 1, 2, ±±æ© –Œ˜≥««¯, 1, 92, 13, 9, 1, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 68, The North Face µ«…Ω∞¸ 65L, 680.00, 1499.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 147, 19, 13, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&q=80
+<==        Row: 67, Specialized …¡µÁ …Ωµÿ≥µ Rockhopper, 4200.00, 7999.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 189, 29, 21, 4, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=800&q=80
+<==        Row: 66, Giant Ω›∞≤Ãÿ π´¬∑≥µ TCR Advanced, 3500.00, 6999.00, 1, 2, …œ∫£ –æ≤∞≤«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80
+<==        Row: 65, Keep ªÆ¥¨ª˙ R1 Pro, 1800.00, 3299.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 190, 31, 22, 4, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 64, —∆¡ÂÃ◊◊∞ 5-30KG ø…µ˜Ω⁄, 680.00, 1299.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80
+<==        Row: 63, °∂∞ŸƒÍπ¬∂¿°∑ ¬Ì∂˚øÀÀπ æ´◊∞∞Ê, 55.00, 89.00, 1, 1, …Ó€⁄ –ƒœ…Ω«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 62, °∂»˝ÃÂ°∑»´Ã◊»˝≤· ¡ı¥»–¿, 85.00, 168.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 134, 22, 16, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80
+<==        Row: 61, °∂Spring Boot µ’Ω°∑ µ⁄4∞Ê, 65.00, 99.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 89, 14, 10, 2, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 60, °∂MySQL±ÿ÷™±ÿª·°∑ »´–¬, 35.00, 59.00, 1, 1, ±±æ© –≥Ø—Ù«¯, 1, 45, 7, 5, 0, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800&q=80
+<==        Row: 59, °∂…Ëº∆ƒ£ Ω°∑ GoF ÷–Œƒ∞Ê, 55.00, 89.00, 1, 3, ±±æ© –Œ˜≥««¯, 1, 78, 12, 8, 2, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80
+<==        Row: 58, °∂¥˙¬Î’˚Ω‡÷Æµ¿°∑ ÷–Œƒ∞Ê, 45.00, 79.00, 1, 2, …Ó€⁄ –∏£ÃÔ«¯, 1, 67, 10, 7, 1, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80
+<==        Row: 57, »ÀÃÂπ§—ß“Œ Herman Miller Aeron, 5500.00, 12000.00, 1, 2, π„÷› –‘Ω–„«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 56, “Àº“ ALEX ≥ÈÃÎπÒ ∞◊…´, 280.00, 599.00, 1, 3, …œ∫£ –æ≤∞≤«¯, 1, 89, 12, 8, 1, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80
+<==        Row: 55, Dyson ¥˜…≠ ¥µ∑Áª˙ HD15, 1800.00, 3200.00, 1, 2, ±±æ© –≥Ø—Ù«¯, 1, 312, 52, 39, 8, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 54, À…œ¬ πˆÕ≤œ¥“¬ª˙ 10KG, 2200.00, 4999.00, 1, 2, ±±æ© –∫£µÌ«¯, 1, 156, 22, 15, 3, 2026-04-18 08:57:27, 5, ≤‚ ‘”√ªß, https://api.dicebear.com/7.x/avataaars/svg?seed=test, 100, https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80
+<==        Row: 53, √¿µƒ ±‰∆µø’µ˜ 1.5∆• π“ª˙, 1200.00, 2999.00, 1, 3, …Ó€⁄ –ƒœ…Ω«¯, 1, 189, 28, 19, 4, 2026-04-18 08:57:27, 4, ’‘¡˘, https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoliu, 92, https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=800&q=80
+<==        Row: 52, Samsonite –¬–„¿ˆ 28¥Á––¿Óœ‰ ∫⁄…´, 680.00, 1299.00, 1, 2, π„÷› –ÃÏ∫”«¯, 1, 156, 24, 17, 3, 2026-04-18 08:57:27, 3, ÕıŒÂ, https://api.dicebear.com/7.x/avataaars/svg?seed=wangwu, 100, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 51, Coach ﬁ¢≥€ Õ–Ãÿ∞¸ ◊ÿ…´, 1800.00, 3500.00, 1, 2, …œ∫£ –∆÷∂´–¬«¯, 1, 234, 38, 28, 6, 2026-04-18 08:57:27, 2, ¿ÓÀƒ, https://api.dicebear.com/7.x/avataaars/svg?seed=lisi, 95, https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80
+<==        Row: 50, Salomon »¯¬Â√… ‘Ω“∞≈‹–¨ 43¬Î, 580.00, 1099.00, 1, 3, ±±æ© –≥Ø—Ù«¯, 1, 134, 19, 13, 2, 2026-04-18 08:57:27, 1, ’≈»˝, https://api.dicebear.com/7.x/avataaars/svg?seed=zhangsan, 98, https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80
+<==      Total: 20
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4c06d50d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7f874571] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1251289592 wrapping com.mysql.cj.jdbc.ConnectionImpl@19fb5ffb] will not be managed by Spring
+==>  Preparing: SELECT id, name, parent_id as parentId, level, sort_order as sortOrder, icon FROM category WHERE deleted = 0 AND status = 1 ORDER BY parent_id, sort_order
+==> Parameters: 
+<==    Columns: id, name, parentId, level, sortOrder, icon
+<==        Row: 1,  ˝¬ÎµÁ◊”, 0, 1, 1, Iphone
+<==        Row: 2, µÁƒ‘∞Ïπ´, 0, 1, 2, Monitor
+<==        Row: 3, ∑˛◊∞–¨∞¸, 0, 1, 3, Goods
+<==        Row: 4, º“æ”…˙ªÓ, 0, 1, 4, House
+<==        Row: 5, Õº È“ÙœÒ, 0, 1, 5, Reading
+<==        Row: 6, ‘À∂ØªßÕ‚, 0, 1, 6, Basketball
+<==      Total: 6
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7f874571]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:53 min
+[INFO] Finished at: 2026-04-29T08:48:50+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.1.5:run (default-cli) on project second-hand-market: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

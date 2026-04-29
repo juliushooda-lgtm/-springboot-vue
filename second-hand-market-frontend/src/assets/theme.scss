@@ -1,0 +1,225 @@
+/* ===== 莫兰蒂色系 + 玻璃拟态设计系统 ===== */
+
+:root {
+  /* 莫兰蒂主色 */
+  --m-sage:    #B5C4B1;
+  --m-warm:    #C9B8A8;
+  --m-blue:    #A8B5C4;
+  --m-rose:    #C4A8B5;
+  --m-olive:   #B8C4A8;
+  --m-stone:   #C4BDB5;
+  --m-sage-d:  #8FA88A;
+  --m-blue-d:  #7A96AA;
+  --m-rose-d:  #AA8A9A;
+
+  /* 背景 */
+  --bg-main:   #EEE9E4;
+  --bg-card:   rgba(255,255,255,0.55);
+  --bg-glass:  rgba(255,255,255,0.35);
+
+  /* 文字 */
+  --text-primary:   #3D3530;
+  --text-secondary: #7A7068;
+  --text-muted:     #ADA49C;
+
+  /* 玻璃效果 */
+  --glass-blur:    blur(20px);
+  --glass-border:  1px solid rgba(255,255,255,0.6);
+  --glass-shadow:  0 8px 32px rgba(100,90,80,0.12);
+
+  /* ===== 弹簧曲线 ===== */
+  --spring:        cubic-bezier(0.34, 1.56, 0.64, 1);   /* 标准弹簧回弹 */
+  --spring-soft:   cubic-bezier(0.25, 1.4,  0.5,  1);   /* 柔和弹簧 */
+  --spring-hard:   cubic-bezier(0.34, 1.8,  0.64, 1);   /* 强力弹簧 */
+  --spring-damp:   cubic-bezier(0.22, 1.2,  0.36, 1);   /* 阻尼感 */
+
+  /* 圆角 */
+  --radius-sm:  10px;
+  --radius-md:  16px;
+  --radius-lg:  24px;
+  --radius-xl:  32px;
+}
+
+/* ===== 全局弹簧动画 ===== */
+
+/* 所有可点击元素的基础弹簧 */
+button, .btn-publish, .btn-login, .btn-icon,
+.cat-pill, .sort-tab, .submit-btn,
+.nav-btn, .glass-btn {
+  transition:
+    transform 0.4s var(--spring),
+    box-shadow 0.3s ease,
+    background 0.25s ease,
+    opacity 0.2s ease;
+
+  &:hover  { transform: translateY(-3px) scale(1.02); }
+  &:active { transform: translateY(1px)  scale(0.96) !important;
+             transition-duration: 0.12s !important; }
+}
+
+/* 卡片弹簧 */
+.product-card, .glass-card, .side-glass,
+.auth-card, .auth-wrap, .hero-glass {
+  transition:
+    transform 0.45s var(--spring),
+    box-shadow 0.35s ease;
+}
+
+/* 头像弹簧 */
+.nav-avatar, .el-avatar {
+  transition: transform 0.4s var(--spring);
+  &:hover { transform: scale(1.12); }
+}
+
+/* 分类标签弹簧 */
+.cat-pill, .cond-chips span, .filter-chip {
+  transition:
+    transform 0.35s var(--spring),
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover  { transform: translateY(-2px) scale(1.04); }
+  &:active { transform: scale(0.94); transition-duration: 0.1s !important; }
+  &.active { transform: translateY(-1px) scale(1.02); }
+}
+
+/* 菜单项弹簧 */
+.sidebar-list li, .side-glass ul li, .nav-item, .menu-item {
+  transition: transform 0.35s var(--spring), background 0.2s ease;
+  &:hover  { transform: translateX(4px); }
+  &:active { transform: translateX(2px) scale(0.98); }
+  &.active { transform: translateX(3px); }
+}
+
+/* 图片卡片弹簧 */
+.product-card {
+  &:hover {
+    transform: translateY(-8px) scale(1.015) !important;
+    box-shadow: 0 24px 56px rgba(100,90,80,0.16) !important;
+  }
+  &:active {
+    transform: translateY(-2px) scale(1.005) !important;
+    transition-duration: 0.15s !important;
+  }
+}
+
+/* 悬浮按钮弹簧 */
+.ov-btn, .action-btn, .unfav-btn {
+  transition: transform 0.35s var(--spring), background 0.2s ease;
+  &:hover  { transform: scale(1.18); }
+  &:active { transform: scale(0.9); transition-duration: 0.1s !important; }
+}
+
+/* 输入框聚焦弹簧 */
+.nav-search, .field :deep(.el-input__wrapper) {
+  transition:
+    transform 0.4s var(--spring),
+    border-color 0.25s ease,
+    box-shadow 0.3s ease;
+
+  &:focus-within, &.is-focus {
+    transform: scaleX(1.01);
+  }
+}
+
+/* 对话框/弹窗弹簧 */
+:deep(.el-dialog) {
+  animation: dialogSpring 0.45s var(--spring) both;
+}
+@keyframes dialogSpring {
+  from { opacity: 0; transform: scale(0.88) translateY(20px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+/* 下拉菜单弹簧 */
+:deep(.el-dropdown-menu) {
+  animation: dropSpring 0.35s var(--spring-soft) both;
+  transform-origin: top center;
+}
+@keyframes dropSpring {
+  from { opacity: 0; transform: scaleY(0.85) translateY(-8px); }
+  to   { opacity: 1; transform: scaleY(1)    translateY(0); }
+}
+
+/* 消息提示弹簧 */
+:deep(.el-message) {
+  animation: msgSpring 0.4s var(--spring) both;
+}
+@keyframes msgSpring {
+  from { opacity: 0; transform: translateY(-20px) scale(0.9); }
+  to   { opacity: 1; transform: translateY(0)     scale(1); }
+}
+
+/* 徽章弹簧 */
+:deep(.el-badge__content) {
+  animation: badgePop 0.4s var(--spring-hard) both;
+}
+@keyframes badgePop {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}
+
+/* 页面切换弹簧 */
+.page-enter-active { animation: pageIn 0.45s var(--spring-damp) both; }
+.page-leave-active { animation: pageOut 0.25s ease both; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)    scale(1); }
+}
+@keyframes pageOut {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translateY(-12px); }
+}
+
+/* 列表项入场弹簧 */
+.list-enter-active {
+  animation: listIn 0.4s var(--spring) both;
+}
+@keyframes listIn {
+  from { opacity: 0; transform: translateX(-16px) scale(0.95); }
+  to   { opacity: 1; transform: translateX(0)     scale(1); }
+}
+
+/* 商品卡片入场（错开动画） */
+.grid .product-card {
+  animation: cardIn 0.5s var(--spring) both;
+  @for $i from 1 through 20 {
+    &:nth-child(#{$i}) { animation-delay: #{($i - 1) * 0.04}s; }
+  }
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(28px) scale(0.94); }
+  to   { opacity: 1; transform: translateY(0)    scale(1); }
+}
+
+/* 侧边栏菜单项错开入场 */
+.side-glass ul li, .sidebar-list li {
+  animation: sideIn 0.4s var(--spring) both;
+  @for $i from 1 through 10 {
+    &:nth-child(#{$i}) { animation-delay: #{($i - 1) * 0.05}s; }
+  }
+}
+@keyframes sideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* 全局玻璃卡片 */
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--radius-lg);
+}
+
+/* 玻璃按钮 */
+.glass-btn {
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.7);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+}

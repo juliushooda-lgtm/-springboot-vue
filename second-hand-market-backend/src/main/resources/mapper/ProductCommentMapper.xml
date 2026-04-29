@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.market.module.product.mapper.ProductCommentMapper">
+
+    <resultMap id="CommentVOMap" type="com.market.module.product.dto.CommentVO">
+        <id column="id" property="id"/>
+        <result column="product_id" property="productId"/>
+        <result column="parent_id" property="parentId"/>
+        <result column="content" property="content"/>
+        <result column="like_count" property="likeCount"/>
+        <result column="created_at" property="createdAt"/>
+        <association property="user" javaType="com.market.module.product.dto.CommentVO$UserInfo">
+            <id column="user_id" property="id"/>
+            <result column="user_nickname" property="nickname"/>
+            <result column="user_avatar" property="avatar"/>
+        </association>
+    </resultMap>
+
+    <!-- 查询商品的所有评论 -->
+    <select id="selectCommentListByProductId" resultMap="CommentVOMap">
+        SELECT
+            c.id,
+            c.product_id,
+            c.parent_id,
+            c.content,
+            c.like_count,
+            c.created_at,
+            u.id as user_id,
+            u.nickname as user_nickname,
+            u.avatar as user_avatar
+        FROM product_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        WHERE c.product_id = #{productId}
+          AND c.deleted = 0
+          AND c.status = 1
+        ORDER BY c.created_at DESC
+    </select>
+
+    <!-- 分页查询商品评论（只查顶级评论） -->
+    <select id="selectCommentPage" resultMap="CommentVOMap">
+        SELECT
+            c.id,
+            c.product_id,
+            c.parent_id,
+            c.content,
+            c.like_count,
+            c.created_at,
+            u.id as user_id,
+            u.nickname as user_nickname,
+            u.avatar as user_avatar
+        FROM product_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        WHERE c.product_id = #{productId}
+          AND c.parent_id = 0
+          AND c.deleted = 0
+          AND c.status = 1
+        ORDER BY c.created_at DESC
+    </select>
+
+    <!-- 查询子评论 -->
+    <select id="selectChildComments" resultMap="CommentVOMap">
+        SELECT
+            c.id,
+            c.product_id,
+            c.parent_id,
+            c.content,
+            c.like_count,
+            c.created_at,
+            u.id as user_id,
+            u.nickname as user_nickname,
+            u.avatar as user_avatar
+        FROM product_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        WHERE c.parent_id = #{parentId}
+          AND c.deleted = 0
+          AND c.status = 1
+        ORDER BY c.created_at ASC
+        <if test="limit != null">
+            LIMIT #{limit}
+        </if>
+    </select>
+
+</mapper>

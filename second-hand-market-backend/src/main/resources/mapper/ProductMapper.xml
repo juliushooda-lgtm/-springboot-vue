@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.market.module.product.mapper.ProductMapper">
+
+    <resultMap id="ProductDetailVOMap" type="com.market.module.product.dto.ProductDetailVO">
+        <id column="id" property="id"/>
+        <result column="title" property="title"/>
+        <result column="description" property="description"/>
+        <result column="price" property="price"/>
+        <result column="original_price" property="originalPrice"/>
+        <result column="stock" property="stock"/>
+        <result column="condition_type" property="conditionType"/>
+        <result column="location" property="location"/>
+        <result column="status" property="status"/>
+        <result column="view_count" property="viewCount"/>
+        <result column="like_count" property="likeCount"/>
+        <result column="favorite_count" property="favoriteCount"/>
+        <result column="comment_count" property="commentCount"/>
+        <result column="created_at" property="createdAt"/>
+        <!-- 图片列表：用 GROUP_CONCAT 聚合后在 VO 层自动转换 -->
+        <result column="image_urls" property="imageUrls"/>
+        <association property="seller" javaType="com.market.module.product.dto.ProductDetailVO$SellerInfo">
+            <id column="seller_id" property="id"/>
+            <result column="seller_nickname" property="nickname"/>
+            <result column="seller_avatar" property="avatar"/>
+            <result column="seller_credit_score" property="creditScore"/>
+        </association>
+    </resultMap>
+
+    <!-- 分页查询商品列表（含主图） -->
+    <select id="selectProductPage" resultMap="ProductDetailVOMap">
+        SELECT
+            p.id,
+            p.title,
+            p.price,
+            p.original_price,
+            p.stock,
+            p.condition_type,
+            p.location,
+            p.status,
+            p.view_count,
+            p.like_count,
+            p.favorite_count,
+            p.comment_count,
+            p.created_at,
+            u.id as seller_id,
+            u.nickname as seller_nickname,
+            u.avatar as seller_avatar,
+            u.credit_score as seller_credit_score,
+            (SELECT pi.image_url FROM product_image pi
+             WHERE pi.product_id = p.id
+             ORDER BY pi.is_main DESC, pi.sort_order ASC
+             LIMIT 1) as image_urls
+        FROM product p
+        LEFT JOIN user u ON p.user_id = u.id
+        WHERE p.deleted = 0 AND p.status = 1
+        <if test="query.categoryId != null">
+            AND p.category_id = #{query.categoryId}
+        </if>
+        <if test="query.keyword != null and query.keyword != ''">
+            AND (p.title LIKE CONCAT('%', #{query.keyword}, '%')
+                 OR p.description LIKE CONCAT('%', #{query.keyword}, '%'))
+        </if>
+        <if test="query.minPrice != null">
+            AND p.price &gt;= #{query.minPrice}
+        </if>
+        <if test="query.maxPrice != null">
+            AND p.price &lt;= #{query.maxPrice}
+        </if>
+        <if test="query.conditionType != null">
+            AND p.condition_type = #{query.conditionType}
+        </if>
+        <if test="query.location != null and query.location != ''">
+            AND p.location LIKE CONCAT('%', #{query.location}, '%')
+        </if>
+        <choose>
+            <when test="query.sort == 'time_desc'">ORDER BY p.created_at DESC</when>
+            <when test="query.sort == 'time_asc'">ORDER BY p.created_at ASC</when>
+            <when test="query.sort == 'price_desc'">ORDER BY p.price DESC</when>
+            <when test="query.sort == 'price_asc'">ORDER BY p.price ASC</when>
+            <when test="query.sort == 'hot_desc'">ORDER BY p.view_count DESC</when>
+            <when test="query.sort == 'like_desc'">ORDER BY p.like_count DESC</when>
+            <otherwise>ORDER BY p.created_at DESC</otherwise>
+        </choose>
+    </select>
+
+    <!-- 查询商品详情（含所有图片） -->
+    <select id="selectProductDetail" resultMap="ProductDetailVOMap">
+        SELECT
+            p.id,
+            p.title,
+            p.description,
+            p.price,
+            p.original_price,
+            p.stock,
+            p.condition_type,
+            p.location,
+            p.status,
+            p.view_count,
+            p.like_count,
+            p.favorite_count,
+            p.comment_count,
+            p.created_at,
+            u.id as seller_id,
+            u.nickname as seller_nickname,
+            u.avatar as seller_avatar,
+            u.credit_score as seller_credit_score,
+            GROUP_CONCAT(pi.image_url ORDER BY pi.is_main DESC, pi.sort_order ASC SEPARATOR ',') as image_urls
+        FROM product p
+        LEFT JOIN user u ON p.user_id = u.id
+        LEFT JOIN product_image pi ON pi.product_id = p.id
+        WHERE p.id = #{productId} AND p.deleted = 0
+        GROUP BY p.id, u.id
+    </select>
+
+    <!-- 查询我的发布 -->
+    <select id="selectMyProducts" resultMap="ProductDetailVOMap">
+        SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type,
+               p.location, p.status, p.view_count, p.like_count, p.favorite_count,
+               p.comment_count, p.created_at,
+               u.id as seller_id, u.nickname as seller_nickname,
+               u.avatar as seller_avatar, u.credit_score as seller_credit_score,
+               (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id
+                ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls
+        FROM product p LEFT JOIN user u ON p.user_id = u.id
+        WHERE p.user_id = #{userId} AND p.deleted = 0
+        ORDER BY p.created_at DESC
+    </select>
+
+    <!-- 查询我的收藏 -->
+    <select id="selectMyFavorites" resultMap="ProductDetailVOMap">
+        SELECT p.id, p.title, p.price, p.original_price, p.stock, p.condition_type,
+               p.location, p.status, p.view_count, p.like_count, p.favorite_count,
+               p.comment_count, p.created_at,
+               u.id as seller_id, u.nickname as seller_nickname,
+               u.avatar as seller_avatar, u.credit_score as seller_credit_score,
+               (SELECT pi.image_url FROM product_image pi WHERE pi.product_id = p.id
+                ORDER BY pi.is_main DESC, pi.sort_order ASC LIMIT 1) as image_urls
+        FROM product p
+        LEFT JOIN user u ON p.user_id = u.id
+        INNER JOIN product_favorite pf ON pf.product_id = p.id AND pf.user_id = #{userId}
+        WHERE p.deleted = 0 AND p.status = 1
+        ORDER BY pf.created_at DESC
+    </select>
+
+</mapper>
